@@ -1,6 +1,6 @@
 [project]
 name = "auto-unmute-superuser"
-version = "0.1.0"
+version = "0.1.1"
 description = "超级用户被群禁言时自动解禁的 NoneBot 插件（操作后恢复保护）"
 keywords = ["nonebot2", "nonebot", "bot", "superuser", "unmute", "group-management"]
 readme = "README.md"
